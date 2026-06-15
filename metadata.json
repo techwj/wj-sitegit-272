@@ -1,0 +1,72 @@
+{
+  "siteId": "fat-loss-lunch-plan",
+  "generatedAt": "2026-06-05T17:20:47.170647",
+  "categories": [
+    "beginner-fat-loss-lunch-plan",
+    "advanced-fat-loss-lunch-plan",
+    "tips-fat-loss-lunch-plan",
+    "history-fat-loss-lunch-plan",
+    "trending-fat-loss-lunch-plan",
+    "tutorials-fat-loss-lunch-plan"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-fat-loss-lunch-plan",
+      "category_name": "Beginner Fat Loss Lunch Plan"
+    },
+    {
+      "category_slug": "advanced-fat-loss-lunch-plan",
+      "category_name": "Advanced Fat Loss Lunch Plan"
+    },
+    {
+      "category_slug": "tips-fat-loss-lunch-plan",
+      "category_name": "Fat Loss Lunch Plan Tips"
+    },
+    {
+      "category_slug": "history-fat-loss-lunch-plan",
+      "category_name": "Fat Loss Lunch Plan History"
+    },
+    {
+      "category_slug": "trending-fat-loss-lunch-plan",
+      "category_name": "Trending Fat Loss Lunch Plan"
+    },
+    {
+      "category_slug": "tutorials-fat-loss-lunch-plan",
+      "category_name": "Fat Loss Lunch Plan Tutorials"
+    }
+  ],
+  "articleCount": 108,
+  "design": {
+    "site_id": "fat-loss-lunch-plan",
+    "color_scheme": {
+      "name": "Ocean Blue",
+      "primary": "#1e3a8a",
+      "secondary": "#3b82f6",
+      "accent": "#60a5fa",
+      "background": "#f8fafc",
+      "text": "#1e293b",
+      "light": "#f1f5f9"
+    },
+    "font": {
+      "name": "Roboto",
+      "family": "'Roboto', sans-serif",
+      "import": "@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');"
+    },
+    "layout": "centered-narrow",
+    "border_radius": "0px",
+    "box_shadow": "0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05)",
+    "article_card_style": "masonry",
+    "header_style": "sticky",
+    "footer_style": "detailed",
+    "modules": [
+      "newsletter-signup",
+      "trending-articles",
+      "social-links",
+      "featured-section",
+      "stats-widget",
+      "popular-tags"
+    ],
+    "site_title": "Fat Loss Lunch Plan Central",
+    "articles_per_row": 3
+  }
+}
